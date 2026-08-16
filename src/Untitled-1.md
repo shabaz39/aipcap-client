@@ -1,0 +1,6 @@
+```
+└── 📁data
+    └── 📁cache
+    └── 📁processed
+    └── uploads
+```
